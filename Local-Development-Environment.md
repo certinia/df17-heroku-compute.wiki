@@ -1,6 +1,6 @@
 # Required programs
 1. [Node.js LTS](https://nodejs.org/en/)
-1. npm (should come with node)
+    1. This should also install npm
 1. [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli)
 1. [RabbitMQ](https://www.rabbitmq.com/download.html)
 
@@ -23,7 +23,9 @@
         
                 System.assert(false, UserInfo.getSessionId());
                 System.assert(false, Url.getSalesforceBaseUrl().toExternalForm());
-    1. Send an HTTP Post request to localhost:8080/primes, with the following header
+    1. Send an HTTP Post request to localhost:8080/primes, with the following header/body
+        1. Substitute your own session ID in the Authorization header
+        1. Substitute your own Salesforce URL in the Referer header
 
                 POST /primes HTTP/1.1
                 Host: localhost:8080
