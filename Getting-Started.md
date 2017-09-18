@@ -19,6 +19,6 @@ TODO - Need to convert to SFDX
             git push heroku master
             heroku addons:create cloudamqp:lemur
             heroku ps:scale web=1 worker=1
-    
+
 # Connecting Force.com and your Heroku App
 * Edit the HerokuPrimes Named Credential endpoint to your own Heroku App endpoint
