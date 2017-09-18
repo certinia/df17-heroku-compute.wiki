@@ -36,6 +36,7 @@ This project is built using [Salesforce DX](https://www.salesforce.com/products/
             git add .
             git commit
             git push heroku master
+            heroku config:set DEBUG=*
             heroku addons:create cloudamqp:lemur
             heroku ps:scale web=1 worker=1
 
