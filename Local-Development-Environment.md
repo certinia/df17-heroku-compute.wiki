@@ -31,7 +31,7 @@
                 Host: localhost:8080
                 Content-Type: application/json
                 Authorization: Bearer 00D7F000001ub3P!AQ0AQGbjAyipuE.7XtaQckLndPJCLxlN8ip6DTfs8Z01HgNY_laAgfnZmPy698dzGVZF3KVXljezxxyMHJRgwVKBi4AGaGro
-                Referer: https://ffdc-ci-1983111819-dev-ed.my.salesforce.com
+                Referer: https://java-innovation-2118-dev-ed.my.salesforce.com
                 Cache-Control: no-cache
                 
                 {
