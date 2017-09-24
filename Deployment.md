@@ -29,12 +29,8 @@ This project is built using [Salesforce DX](https://www.salesforce.com/products/
     1. Replace df17-heroku-compute with your own app name
     1. This will create a new Heroku App, deploy the Node.js app and start a web and worker dyno
     
-            cd heroku
-            git init
             heroku apps:create df17-heroku-compute
             heroku git:remote -a df17-heroku-compute
-            git add .
-            git commit
             git push heroku master
             heroku config:set DEBUG=*
             heroku addons:create cloudamqp:lemur
